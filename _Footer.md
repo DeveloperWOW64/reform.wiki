@@ -1,1 +1,1 @@
-The reform wiki
+Reform is a basic drawing application for the Universal Windows Platform.
